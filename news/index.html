@@ -376,8 +376,8 @@
 
   <article class="second">
     <figure>
-      <img id="news-eye" alt="Mr. Tofu Ciabatta in morning light, both eyes open, one still a little watery, a handkerchief and cucumber beside him">
-      <figcaption data-i18n-html="eyeCap"><b>Morning, both eyes open.</b> One bright, one still watery. By nightfall, witnesses say, he is at full capacity. Illustration: The Chew Your Times.</figcaption>
+      <img id="news-eye" alt="Mr. Tofu Ciabatta standing tall in morning light, both eyes bright and open, waving, cucumber and seeds at his feet">
+      <figcaption data-i18n-html="eyeCap"><b>Morning, both eyes open.</b> The handkerchief, folded and unused. By nightfall, witnesses say, he is at full capacity. Illustration: The Chew Your Times.</figcaption>
     </figure>
     <div>
       <p class="kicker" data-i18n="eyeKicker">December 8 Bulletin</p>
@@ -459,17 +459,19 @@
   </article>
 
   <!-- November 22: the recovered diary (demoted from lead) -->
-  <article class="second" style="grid-template-columns: 1fr;">
-    <p class="kicker" data-i18n="dKicker">Enclosure &middot; Top Story</p>
-    <h2 data-i18n="dHead">Recovered Diary Reveals Hamster's Secret Travels While Owners Were Away</h2>
-    <div class="lead-grid" style="grid-template-columns: 1fr;">
-      <div>
-        <p class="byline" data-i18n-html="dBy">By <b>NORA</b>, The Chew Your Times Desk</p>
-        <p class="body" data-i18n="dB1">PRAGUE &mdash; The Chew Your Times has obtained a diary, recovered from beneath the bedding, covering the nights the owners were away on vacation. According to the log, Mr. Tofu Ciabatta did not merely run. He traveled. In eight nights he covered 13,009 rotations, roughly the distance, by wheel, from Prague to Kutn&aacute; Hora and back, and across the full 48 nights on record, 71,504 rotations, about 62.8 kilometres, all without once leaving the enclosure.</p>
-        <p class="body" data-i18n="dB2">The diary&rsquo;s most striking entry covers the night of 16 November, the one night the official count goes blank. &lsquo;Off the record,&rsquo; it reads. &lsquo;Diplomatic mission to the seed stash. Do not follow.&rsquo;</p>
-        <p class="body" data-i18n="dB3">Other entries describe a midnight summit with the camera on its tripod, a formal protest over the carrot ration, and a daring sprint at full speed, after which the author simply wrote: &lsquo;Worth it.&rsquo;</p>
-        <p class="body" data-i18n="dB4">The wheel, a Niteangel, declined to comment. Natalia, keeper of the counts, has not commented either; her emails stopped on 5 November.</p>
-      </div>
+  <article class="second">
+    <figure>
+      <img id="news-diary" alt="Mr. Tofu Ciabatta writing in his diary by lantern light beside a hand-drawn map of his secret travels">
+      <figcaption data-i18n-html="dCap"><b>The diary, recovered.</b> Entries, maps and one diplomatic mission, recorded by lantern light. Illustration: The Chew Your Times.</figcaption>
+    </figure>
+    <div>
+      <p class="kicker" data-i18n="dKicker">Enclosure &middot; Top Story</p>
+      <h2 data-i18n="dHead">Recovered Diary Reveals Hamster's Secret Travels While Owners Were Away</h2>
+      <p class="byline" data-i18n-html="dBy">By <b>NORA</b>, The Chew Your Times Desk</p>
+      <p class="body" data-i18n="dB1">PRAGUE &mdash; The Chew Your Times has obtained a diary, recovered from beneath the bedding, covering the nights the owners were away on vacation. According to the log, Mr. Tofu Ciabatta did not merely run. He traveled. In eight nights he covered 13,009 rotations, roughly the distance, by wheel, from Prague to Kutn&aacute; Hora and back, and across the full 48 nights on record, 71,504 rotations, about 62.8 kilometres, all without once leaving the enclosure.</p>
+      <p class="body" data-i18n="dB2">The diary&rsquo;s most striking entry covers the night of 16 November, the one night the official count goes blank. &lsquo;Off the record,&rsquo; it reads. &lsquo;Diplomatic mission to the seed stash. Do not follow.&rsquo;</p>
+      <p class="body" data-i18n="dB3">Other entries describe a midnight summit with the camera on its tripod, a formal protest over the carrot ration, and a daring sprint at full speed, after which the author simply wrote: &lsquo;Worth it.&rsquo;</p>
+      <p class="body" data-i18n="dB4">The wheel, a Niteangel, declined to comment. Natalia, keeper of the counts, has not commented either; her emails stopped on 5 November.</p>
     </div>
   </article>
 
@@ -679,8 +681,9 @@
 <script src="news-eye.js"></script>
 <script src="news-hand.js"></script>
 <script src="news-miss.js"></script>
+<script src="news-diary.js"></script>
 <script>
-["wheel","bedding","peanut","silentwheel","race","rename","theft","cleaning","vanishing","tree","case","dream","santa","eye","hand","miss"].forEach(function (n) { document.getElementById("news-" + n).src = window.NEWS_IMG[n]; });
+["wheel","bedding","peanut","silentwheel","race","rename","theft","cleaning","vanishing","tree","case","dream","santa","eye","hand","miss","diary"].forEach(function (n) { document.getElementById("news-" + n).src = window.NEWS_IMG[n]; });
 
 var translations = {
   uk: {
