@@ -2434,6 +2434,7 @@
           >
 
             <div id="historyList"></div>
+            <p class="history-note">* Battery possibly low; changed 10 Dec.</p>
 
           </div>
 
@@ -4720,7 +4721,7 @@
             ": " +
             Number(entry.s).toLocaleString(
               language === "uk" ? "uk-UA" : "en-US"
-            );
+            ) + (entry.n || "");
 
           rect.appendChild(tip);
           svg.appendChild(rect);
@@ -4736,7 +4737,7 @@
           label.setAttribute("text-anchor", "middle");
           label.setAttribute("class", "bar-label");
 
-          label.textContent = formatDay(entry.d, language);
+          label.textContent = formatDay(entry.d, language) + (entry.n || "");
 
           svg.appendChild(label);
 
@@ -4856,7 +4857,7 @@
             count.textContent =
               entry.s.toLocaleString(
                 language === "uk" ? "uk-UA" : "en-US"
-              ) + " \u00b7 " + km(entry.s);
+              ) + (entry.n || "") + " \u00b7 " + km(entry.s);
             row.appendChild(day);
             row.appendChild(count);
             block.appendChild(row);
